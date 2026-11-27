@@ -1,0 +1,4 @@
+# Beamer's no-argument macros intentionally appear without trailing braces.
+CmdLine {
+  -n1
+}
